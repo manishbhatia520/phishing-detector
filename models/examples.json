@@ -1,0 +1,26 @@
+{
+  "Phishing sample": {
+    "PctExtHyperlinks": 0.0,
+    "PctExtResourceUrls": 0.6428571429,
+    "PctNullSelfRedirectHyperlinks": 1.0,
+    "PctExtNullSelfRedirectHyperlinksRT": -1.0,
+    "FrequentDomainNameMismatch": 0.0,
+    "NumNumericChars": 0.0,
+    "ExtMetaScriptLinkRT": 0.0,
+    "NumDash": 0.0,
+    "SubmitInfoToEmail": 0.0,
+    "PathLevel": 4.0
+  },
+  "Legitimate sample": {
+    "PctExtHyperlinks": 0.0934065934,
+    "PctExtResourceUrls": 0.5111111111,
+    "PctNullSelfRedirectHyperlinks": 0.0274725275,
+    "PctExtNullSelfRedirectHyperlinksRT": 1.0,
+    "FrequentDomainNameMismatch": 0.0,
+    "NumNumericChars": 9.0,
+    "ExtMetaScriptLinkRT": 0.0,
+    "NumDash": 7.0,
+    "SubmitInfoToEmail": 0.0,
+    "PathLevel": 2.0
+  }
+}
