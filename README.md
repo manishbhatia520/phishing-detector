@@ -1,3 +1,64 @@
+# Phishing Website Detection Using Machine Learning and Ensemble Learning
+
+## 📌 Project Overview
+This project focuses on detecting phishing websites using Machine Learning and Ensemble Learning techniques. It analyzes website and URL-based features to classify websites as legitimate or phishing.
+
+## 🎯 Objectives
+- Detect phishing and legitimate websites.
+- Apply multiple Machine Learning classification algorithms.
+- Compare model performance.
+- Explore Ensemble Learning for improved prediction.
+- Contribute to website security and cybersecurity awareness.
+
+## 🤖 Machine Learning Algorithms
+1. Random Forest Classifier
+2. Logistic Regression
+3. Decision Tree Classifier
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Machine Learning
+- Ensemble Learning
+
+## ⚙️ Project Workflow
+1. Dataset Collection
+2. Data Preprocessing
+3. Feature Extraction
+4. Exploratory Data Analysis
+5. Model Training
+6. Model Evaluation
+7. Phishing Website Prediction
+
+## 📊 Model Evaluation
+Models can be evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+
+## 🔐 Applications
+- Phishing Website Detection
+- Cybersecurity
+- Website Security Analysis
+- Online Threat Identification
+
+## 👨‍💻 Author
+**Er. Manish**
+
+Computer Engineering | Machine Learning | Data Analytics
+
+---
+*This project demonstrates the application of Machine Learning classification techniques to cybersecurity problems.*
+- URL-only model is less accurate (~91%) than the full-feature model (~97-98%) because it cannot see page content.
+- One dataset only; adversarial evasion and concept drift are not tested.
+- Next steps: URL feature extractor for real-time use, stacking ensemble, SHAP explanations, browser extension.
+
 # 🎣 Phishing Website Detection using Machine Learning & Ensemble Techniques
 
 Compares 6 classifiers (SVM, Decision Tree, KNN, AdaBoost, Random Forest, XGBoost) on a Kaggle phishing
@@ -61,13 +122,3 @@ a Random Forest on only those columns. Held-out accuracy of this URL-only model:
 dataset's columns, so use it as a learning demo, not as real protection. The URL is normalised to `http://` because
 almost all URLs in the dataset use http.
 
-## Deploy (Streamlit Community Cloud)
-Push this repo to GitHub, sign in at share.streamlit.io with GitHub, choose the repo, branch `main` and main file
-`app.py`. The app trains its models from the CSV on first start, so no saved model file is needed.
-
-## Limitations / future work
-- URL-only model is less accurate (~91%) than the full-feature model (~97-98%) because it cannot see page content.
-- One dataset only; adversarial evasion and concept drift are not tested.
-- Next steps: URL feature extractor for real-time use, stacking ensemble, SHAP explanations, browser extension.
-
-Author: Manish Anil Bhatia
