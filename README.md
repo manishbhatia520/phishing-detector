@@ -114,11 +114,4 @@ Observations: ensemble models (XGBoost, Random Forest) lead in both runs; using 
 1 percentage point more accuracy than the top 10. Recall is the share of phishing sites caught.
 Results come from a single split plus 5-fold CV on one dataset, so treat them as indicative.
 
-## URL checker (type a URL, get a verdict)
-The dataset has no raw URLs, only pre-computed features. So the URL tab uses the 20 dataset features that can be
-computed from the **URL text alone** (length, dots, dashes, digits, IP address, sensitive words, ...) and trains
-a Random Forest on only those columns. Held-out accuracy of this URL-only model: **about 90.8%**
-(precision 90.0%, recall 91.8%). It never opens the website, and the feature definitions are my best match to the
-dataset's columns, so use it as a learning demo, not as real protection. The URL is normalised to `http://` because
-almost all URLs in the dataset use http.
 
